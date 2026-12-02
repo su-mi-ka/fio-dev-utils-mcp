@@ -1,0 +1,8 @@
+{
+  "mcpServers": {
+    "fio-dev-utils": {
+      "command": "uvx",
+      "args": ["--from", "/path/to/fio-dev-utils-mcp", "fio-dev-utils-mcp"]
+    }
+  }
+}
